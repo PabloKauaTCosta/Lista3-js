@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Temperatura</title>
+    <link rel="stylesheet" href="temperatura.css">
+</head>
+<body>
+    <h2>Temperatura</h2>
+
+    Temp: <input id="temp" step="0.01"><br>
+
+    De: <select id="tipo">
+        <option value="CtoK">Celsius para Kelvin</option>
+        <option value="KtoC">Kelvin para Celsius</option>
+        </select><br>
+
+    <button onclick="calc()">Converter</button>
+
+    <div id="resultadoFinal"></div>
+
+    <script src="temperatura.js"></script>
+</body>
+</html>
